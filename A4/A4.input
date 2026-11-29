@@ -1,0 +1,11 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+1,0,3,"Sample, Mr. A",male,22,1,0,T1,7.25,,S
+2,1,1,"Sample, Mrs. B",female,38,1,0,T2,71.28,C85,C
+3,1,3,"Sample, Miss. C",female,26,0,0,T3,7.92,,S
+4,0,1,"Sample, Mr. D",male,54,0,0,T4,51.86,E46,S
+5,0,3,"Sample, Miss. E",female,14,0,0,T5,7.85,,S
+6,1,2,"Sample, Mrs. F",female,29,0,0,T6,26.0,,S
+7,0,2,"Sample, Mr. G",male,35,0,0,T7,13.0,,S
+8,0,3,"Sample, Mr. H",male,,0,0,T8,8.05,,Q
+9,0,1,"Sample, Mrs. I",female,48,0,0,T9,50.0,,C
+10,1,3,"Sample, Mr. J",male,19,0,0,T10,7.9,,S

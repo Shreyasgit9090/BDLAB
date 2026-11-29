@@ -1,0 +1,7 @@
+Hadoop is an open source framework for big data
+Hadoop stores data in HDFS
+MapReduce processes data in parallel
+The mapper emits a key and a value
+The reducer adds the values for each key
+Big data needs big clusters
+Goodbye Hadoop
